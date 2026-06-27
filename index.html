@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Delicias del Ayer | Panadería Artesanal</title>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Work+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<!-- ===== SIDE MENU ===== -->
+<div id="side-menu" class="side-menu hidden">
+  <div class="side-menu__overlay" id="side-menu-overlay"></div>
+  <aside class="side-menu__panel">
+    <div class="side-menu__header">
+      <h2 class="side-menu__logo">Delicias</h2>
+      <button class="icon-btn" id="side-menu-close">
+        <span class="material-symbols-outlined">close</span>
+      </button>
+    </div>
+    <nav class="side-menu__nav">
+      <a href="#" data-page="inicio" class="side-nav-link active">Inicio</a>
+      <a href="#" data-page="menu-frios" class="side-nav-link">Menú Fríos</a>
+      <a href="#" data-page="menu-calientes" class="side-nav-link">Menú Calientes</a>
+      <a href="#" data-page="historia" class="side-nav-link">Nuestra Historia</a>
+      <a href="#" data-page="resenas" class="side-nav-link">Reseñas</a>
+    </nav>
+    <div class="side-menu__footer">
+      <p class="label-caps">Contacto</p>
+      <p class="body-md muted">Calle de la Harina, 12</p>
+      <p class="body-md primary-text bold">+34 91 123 4567</p>
+    </div>
+  </aside>
+</div>
+
+<!-- ===== TOP APP BAR ===== -->
+<header class="topbar">
+  <div class="topbar__left">
+    <button class="icon-btn" id="menu-open-btn">
+      <span class="material-symbols-outlined">menu</span>
+    </button>
+    <h1 class="topbar__title">Delicias del Ayer</h1>
+  </div>
+  <div class="topbar__right">
+    <nav class="topbar__nav" id="desktop-nav">
+      <a href="#" data-page="inicio" class="topbar-link active">Home</a>
+      <a href="#" data-page="menu-frios" class="topbar-link">Menú</a>
+      <a href="#" data-page="historia" class="topbar-link">Nosotros</a>
+      <a href="#" data-page="resenas" class="topbar-link">Reseñas</a>
+    </nav>
+    <button class="icon-btn" id="cart-btn">
+      <span class="material-symbols-outlined">shopping_bag</span>
+      <span class="cart-badge hidden" id="cart-count">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- ===== PAGES CONTAINER ===== -->
+<main id="app">
+
+  <!-- ==============================
+       PAGE: INICIO
+  =============================== -->
+  <div id="page-inicio" class="page active">
+    <div class="container">
+
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero__text">
+          <div class="hero__logo-wrap">
+            <img src="https://lh3.googleusercontent.com/aida/AP1WRLt1M3s2j2NQzvrYVR8tNVQ34bCVK9sf45oqEOIqZb7ga4IyfUN0P_QR8qL7SPi_Od9b1zKgq_9nqDGFPyDU-Fyk_Zl06wFBa3RhFtFbiwQ4GuqOdjCnVGzeMh4Ic0OZdpxm9UetAj2fc2eGXuiSCMMIjkn_91CtA8zuPLXM88cJ6qEXMspgj6Tp8AMv1uRWnoMAwQZanWAuODFQJYiNDFtjyBiTD1fLSHXfkkJHuJZfwfHf8dyol3QfGcg" alt="Delicias del Ayer Logo" class="hero__logo">
+          </div>
+          <div class="badge">Artesanal desde 1990</div>
+          <h2 class="display-lg">Tradición en cada bocado</h2>
+          <p class="body-lg muted">Recuperamos los sabores de antaño con ingredientes orgánicos y procesos lentos de fermentación. Pan que sabe a hogar y huele a historia.</p>
+          <div class="hero__actions">
+            <button class="btn-primary" data-page="menu-calientes">Explorar Menú</button>
+            <button class="btn-ghost" data-page="historia">Nuestra Historia</button>
+          </div>
+        </div>
+        <div class="hero__image-wrap">
+          <div class="hero__image-frame">
+            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuDy0inYIrmOouqYOmBS9pKlp0DDyS9bRr0X292uwDIJL0NKzlGsDh17VNabiLzO8_DtMJWyfgjyPujBgvYOz81yTuYY0_l2JvumXb4r8tmKhiJn5AxAxU6oM8dbGFqAfBwACW60qUFwLpq9H741OOxF6vtbScMkx5EZK1CgRDax9rzIAIjPjJswvlVlLVAzvt5TZX-IiA_p7lp2n2frOHv01h0VvO4FEBWN-VVEhCEdVb3QY8ddZhL7QeSyxnFMoHDQwGF3FF383E4" alt="Pan artesanal" class="hero__img">
+          </div>
+          <div class="hero__floating-badge">
+            <span class="material-symbols-outlined">eco</span>
+            <div>
+              <p class="label-caps">100% Natural</p>
+              <p class="caption muted">Sin aditivos</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Ornamental Divider -->
+      <div class="divider"><span>✦</span></div>
+
+      <!-- Features -->
+      <section class="features">
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">grain</span>
+          <h3 class="headline-sm">Masa Madre</h3>
+          <p class="body-md muted">Fermentación lenta de 72 horas para un sabor profundo y digestión óptima.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">compost</span>
+          <h3 class="headline-sm">Ingredientes Orgánicos</h3>
+          <p class="body-md muted">Harinas de molino local, mantequilla de creamería artesanal.</p>
+        </div>
+        <div class="feature-card">
+          <span class="material-symbols-outlined feature-icon">local_fire_department</span>
+          <h3 class="headline-sm">Horno de Leña</h3>
+          <p class="body-md muted">Cocción en horno de piedra calentado con leña de encino desde 1990.</p>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section">
+        <div class="section__header">
+          <div class="divider"><span>✦</span></div>
+          <h2 class="headline-md text-center" style="margin:24px 0 8px">Especialidades del Día</h2>
+          <p class="body-md muted text-center">Recién horneado esta mañana</p>
+        </div>
+        <div class="products-grid" id="featured-products">
+          <!-- Rendered by JS -->
+        </div>
+        <div class="text-center" style="margin-top:40px">
+          <button class="btn-primary" data-page="menu-calientes">Ver Menú Completo</button>
+        </div>
+      </section>
+
+      <!-- CTA Banner -->
+      <section class="cta-banner">
+        <p class="label-caps" style="opacity:.7;margin-bottom:8px">Visítanos hoy</p>
+        <h2 class="headline-md" style="color:#fff8f6;margin-bottom:16px">¿Listo para sentir el aroma de la tradición?</h2>
+        <p class="body-md" style="color:#d4ada1;margin-bottom:32px">Calle de la Harina, 12 · Abierto de lunes a sábado, 7am – 8pm</p>
+        <a href="tel:+34911234567" class="btn-light">Llamar ahora</a>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- ==============================
+       PAGE: MENÚ FRÍOS
+  =============================== -->
+  <div id="page-menu-frios" class="page">
+    <div class="container">
+      <section class="page-header text-center">
+        <div class="badge" style="margin:0 auto 16px">Nuestra Selección</div>
+        <h2 class="display-lg-mobile">Productos Fríos</h2>
+        <p class="body-lg muted" style="max-width:520px;margin:16px auto 0">Pasteles, tartas y delicias frías elaboradas con maestría y servidas a la temperatura perfecta.</p>
+      </section>
+      <div class="divider"><span>✦</span></div>
+      <div class="products-grid" id="frios-products"></div>
+    </div>
+  </div>
+
+  <!-- ==============================
+       PAGE: MENÚ CALIENTES
+  =============================== -->
+  <div id="page-menu-calientes" class="page">
+    <div class="container">
+      <section class="page-header text-center">
+        <div class="badge" style="margin:0 auto 16px">Recién Horneado</div>
+        <h2 class="display-lg-mobile">Productos Calientes</h2>
+        <p class="body-lg muted" style="max-width:520px;margin:16px auto 0">Directo del horno cada mañana. Croissants, panes y bollería que llenan el local de aroma.</p>
+      </section>
+      <div class="divider"><span>✦</span></div>
+      <div class="products-grid" id="calientes-products"></div>
+    </div>
+  </div>
+
+  <!-- ==============================
+       PAGE: NUESTRA HISTORIA
+  =============================== -->
+  <div id="page-historia" class="page">
+    <div class="container">
+      <section class="text-center" style="margin-bottom:64px">
+        <div class="badge" style="margin:0 auto 16px">Desde 1990</div>
+        <h2 class="display-lg-mobile">El Aroma de la Tradición</h2>
+        <p class="body-lg muted" style="max-width:580px;margin:20px auto 0">Tres décadas amasando historias, recetas y comunidad en el corazón del barrio.</p>
+      </section>
+
+      <article class="historia-article">
+        <div class="historia-article__text">
+          <span class="historia-year">1990</span>
+          <h3 class="headline-md">El Primer Hornito</h3>
+          <p class="body-lg muted">Todo comenzó con un horno de piedra, dos sacos de harina y la receta de la abuela Carmen. Un pequeño local de 30 m² que olía a pan recién hecho desde las cuatro de la madrugada.</p>
+          <p class="body-md muted" style="margin-top:16px">La masa madre original, capturada en 1990, sigue viva hoy en cada hogaza que sale del horno.</p>
+        </div>
+        <div class="historia-article__image grayscale-hover">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFy58jI43aRfwfIfjitBhnaw-X8r11McuMWfvPLynX5Q_lpojGnVPbJoJfxWUW5KuYdr1Go4uGnpUMJDVwXnyDMla3mn55mEZoqgK3KAC2FD0OMBFR2i0geD1htRlNMxpzCiGX-iTWqrUP5HzGP2tBKKVGLshFdfs36jFKqFu7H38MOInTs0acF0LJldwRvnAXwOwAEH8DD_7icGHa079Qykwrg5PIpI6Pm4Ht4KmZXk51sZbLWB51thYVFJRp5bWbeyAj4vO9p-I" alt="El primer hornito 1990">
+        </div>
+      </article>
+
+      <div class="divider"><span>✦</span></div>
+
+      <article class="historia-article historia-article--reverse">
+        <div class="historia-article__image">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuAh0qrrQ4bVIwfq7XewUF416DIHM5ShiDIUIuILCJldbj_Y6ck71TkdzeYCdVhTpKmfBPsjjZBP28CaTi-QIDcwl5U9Thnu__UtWXIvTKUu8mNUM0g65YrFOCcUz0kQDQA2NO5IF1DadZO7NJvuC0oYLwiCErjK04kQudBIBnIM5c2q171AzC3iOwQc4p3CEx-nHNp8gc2_kyPF-oeHhhplzJq6yCwZzsHQuAXcAnMrhOYzZ72zJ8VSY_aoPlIgydTYS-LNPutLoX8" alt="Un refugio de encuentro">
+        </div>
+        <div class="historia-article__text">
+          <span class="historia-year">2005</span>
+          <h3 class="headline-md">Un Refugio de Encuentro</h3>
+          <p class="body-lg muted">El local creció. Las mesas de mármol, las sillas tapizadas y el mostrador de madera convirtieron la panadería en el salón de reuniones del barrio. Aquí se han celebrado bodas, bautizos y primeros desayunos.</p>
+        </div>
+      </article>
+
+      <div class="divider"><span>✦</span></div>
+
+      <article class="historia-article">
+        <div class="historia-article__text">
+          <span class="historia-year">2018</span>
+          <h3 class="headline-md">El Retorno a la Masa Madre</h3>
+          <p class="body-lg muted">Cuando el pan industrial inundó el mercado, nosotros volvimos al origen. Fermentaciones de 72 horas, harinas de molino local y la paciencia como ingrediente principal.</p>
+        </div>
+        <div class="historia-article__image round-image">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuA_lOIlgAgfu3Mbl7lSKom9BVdYerewnOFWZmqcHXN6tjyz_e-qM6YEd8HsE9yXCcGMYrJFvf-xAcxEiEwsSna3Kcgq8ikTkUTCC58rOrLfOuC-itFTO-hFcgdR86OvfYWPQ0B6Jvxp79A0Gc7jb0n4V_g9H2ElBo-gDoif1GqxYEH1PII8xX0il1JTaSTJIALcyquUPbMidk0e0uTTsY9G3NrtDtFOHzptJL2OTaCGc0dyOppzqhO6xSQuE1hRoHTETzrcYPhsSIg" alt="Masa madre artesanal">
+        </div>
+      </article>
+
+      <div class="divider"><span>✦</span></div>
+
+      <article class="historia-article historia-article--reverse">
+        <div class="historia-article__image">
+          <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8QYTgGu8aIyHxs4wGIP6pKWmiL9p6wuPyNSYrT2tt-QNf9o8KuvDRJTe0MiMnhR1kuGJvO76wXmk-WSBA87944361P8krtpP7As-BAC942gkr2pwBXnUh4CTx75w5Mf9u4oK-KKr3E5Kzz_AoehYltwED4_j-yM9SS70aH5c9FG3ZTzSF9Vf-FKxfBE6VPUAo6q5sXzQG_ZHl41ls49hotxeyNn-3_XYsCAV_j7U-OQMLB2QMGNWfhRTHpnGOnSnIoBQAei2_9mA" alt="Tradición conectada">
+        </div>
+        <div class="historia-article__text">
+          <span class="historia-year">Hoy</span>
+          <h3 class="headline-md">Tradición Conectada</h3>
+          <p class="body-lg muted">Sin perder la esencia, abrimos las puertas digitales. El mismo pan de siempre, ahora disponible para que lo encargues antes de que salga del horno.</p>
+        </div>
+      </article>
+
+      <section class="quote-section">
+        <blockquote>
+          <p class="headline-md italic">"Nuestra historia se escribe con harina, agua y tiempo."</p>
+          <cite class="label-caps muted" style="margin-top:16px;display:block">— Carmen, fundadora</cite>
+        </blockquote>
+      </section>
+    </div>
+  </div>
+
+  <!-- ==============================
+       PAGE: RESEÑAS
+  =============================== -->
+  <div id="page-resenas" class="page">
+    <div class="container">
+      <section class="page-header text-center">
+        <h2 class="display-lg-mobile">Reseñas</h2>
+        <p class="body-lg muted" style="max-width:500px;margin:16px auto 0">La Voz de Nuestros Comensales</p>
+      </section>
+
+      <!-- Favoritos -->
+      <section style="margin-bottom:64px">
+        <h3 class="headline-sm" style="border-bottom:1px solid #d4c3be;padding-bottom:16px;margin-bottom:32px">Favoritos de Siempre</h3>
+        <div class="favoritos-grid">
+          <div class="favorito-card">
+            <div class="favorito-card__img">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuB38H24f-u0Hyk19ivqsgBq94zL4-d7LyEqzP_szyD4v3_yLD4uaKZgefJqtmMZL2lIT12O2_HKkOVr10eNbN0N-ZOWohnYLGtha3gCsHyCVltcHrzoe-WX-g0f1S_aZqrj_RxzYRmPwNwuu40xAmBesnSZvv_D7xKZVvoMyLSw1Rz6TuTC1Dv4GdIYX7QQuxmN_S0pETH63Jlg1ICdqQzDI7BftOasw5OmNXPUrdW1PcEiFz3UM1Ey5ve3HRAW3zh6o07ALqHT9L4" alt="Hojaldre de Manzana">
+            </div>
+            <h4 class="headline-sm" style="margin-top:16px;margin-bottom:4px">Hojaldre de Manzana</h4>
+            <div class="stars">★★★★★</div>
+            <p class="body-md muted" style="margin-top:8px">El más pedido cada otoño.</p>
+          </div>
+          <div class="favorito-card">
+            <div class="favorito-card__img">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuALBJ5htU756iQjcWMsJJF_eJreeCKvg-3jbAP2h92fqUe5tH8O5B5oabqe24ykSbbDSO57Hv__BYmnoojGAnjBJDFe489DaCHSR73U0ZGSw2AKRo1RdjVL6VLNtN1cMdfxzF8vB1geecABCJc3XcScc6d4geMDbHyS3RExK7ouRj604NFxIKh2lVGiljzRPQhuQ4iJYLyaMCFR2xGapf6PswdYNZL929WHudgZm1Y4vFbgPaLr8V7U4JOYEMaObfFWi6XG__PD1e4" alt="Trufas de Cacao">
+            </div>
+            <h4 class="headline-sm" style="margin-top:16px;margin-bottom:4px">Trufas de Cacao</h4>
+            <div class="stars">★★★★★</div>
+            <p class="body-md muted" style="margin-top:8px">Intensas, aterciopeladas, perfectas.</p>
+          </div>
+          <div class="favorito-card">
+            <div class="favorito-card__img">
+              <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCY1KJkjWN38nK99b9OM5MvVBFLkHbJKYpW_Hm5sdtuVIz7wOPZWh3fMD_misc0JsRVmJkYWitKhghRAwHfJQdfrxT8U5_O2lI8hxmhqDGok8lAU0552poOVF_1cggIsIDgURekM4bpz5Rt7riCnfrGhz4HN46tcMZz9-vx8m7I-yR6nj0r9Aw-be_gkAGgpCAQnFX8QCKRrD4by-3tlejEiQ3yXA5F49pUAZVgmzoUKLzmwVjKshYbXGyKbn_OcYY562hV4l8qe2E" alt="Pan de Masa Madre">
+            </div>
+            <h4 class="headline-sm" style="margin-top:16px;margin-bottom:4px">Pan de Masa Madre</h4>
+            <div class="stars">★★★★★</div>
+            <p class="body-md muted" style="margin-top:8px">El auténtico, de toda la vida.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reviews -->
+      <section style="margin-bottom:64px">
+        <h3 class="headline-sm" style="display:flex;align-items:center;gap:12px;margin-bottom:32px">
+          <span class="material-symbols-outlined" style="color:#442a22">format_quote</span>
+          Lo que dicen nuestros clientes
+        </h3>
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- CTA Write Review -->
+      <section class="cta-banner">
+        <h3 class="headline-md" style="color:#fff8f6;margin-bottom:12px">¿Te gustaría compartir tu historia?</h3>
+        <p class="body-md" style="color:#d4ada1;margin-bottom:28px">Cada reseña nos ayuda a seguir mejorando y llegar a más personas que aman el buen pan.</p>
+        <button class="btn-light" id="open-review-form">Escribir una reseña</button>
+      </section>
+
+      <!-- Review Form Modal -->
+      <div id="review-modal" class="modal hidden">
+        <div class="modal__backdrop" id="modal-backdrop"></div>
+        <div class="modal__box">
+          <div class="modal__header">
+            <h3 class="headline-sm">Tu reseña</h3>
+            <button class="icon-btn" id="close-review-modal">
+              <span class="material-symbols-outlined">close</span>
+            </button>
+          </div>
+          <div class="modal__body">
+            <label class="form-label">Tu nombre</label>
+            <input type="text" class="form-input" id="review-name" placeholder="Ej: María García">
+            <label class="form-label" style="margin-top:20px">Puntuación</label>
+            <div class="star-picker" id="star-picker">
+              <span class="star-pick" data-val="1">★</span>
+              <span class="star-pick" data-val="2">★</span>
+              <span class="star-pick" data-val="3">★</span>
+              <span class="star-pick" data-val="4">★</span>
+              <span class="star-pick" data-val="5">★</span>
+            </div>
+            <label class="form-label" style="margin-top:20px">Tu comentario</label>
+            <textarea class="form-input form-textarea" id="review-text" placeholder="Cuéntanos tu experiencia..."></textarea>
+            <button class="btn-primary" style="width:100%;margin-top:24px" id="submit-review">Enviar reseña</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==============================
+       PAGE: DETALLE PRODUCTO
+  =============================== -->
+  <div id="page-detalle" class="page">
+    <div class="container">
+      <button class="btn-ghost btn-back" id="back-btn">
+        <span class="material-symbols-outlined">arrow_back</span>
+        Volver al menú
+      </button>
+      <div class="detalle-layout">
+        <section class="detalle-image-wrap">
+          <img id="detalle-img" src="" alt="" class="detalle-img">
+        </section>
+        <section class="detalle-info">
+          <div class="badge" id="detalle-badge">Caliente</div>
+          <h2 class="headline-md" id="detalle-nombre" style="margin-top:12px"></h2>
+          <div class="stars" id="detalle-stars" style="margin:8px 0"></div>
+          <p class="display-price" id="detalle-precio"></p>
+          <p class="body-lg muted" id="detalle-desc" style="margin-top:16px;margin-bottom:32px"></p>
+          <div class="detalle-ingredients">
+            <p class="label-caps muted" style="margin-bottom:12px">Ingredientes principales</p>
+            <ul class="ingredient-list" id="detalle-ingredientes"></ul>
+          </div>
+          <div class="detalle-actions">
+            <div class="qty-picker">
+              <button class="qty-btn" id="qty-minus">−</button>
+              <span id="qty-val">1</span>
+              <button class="qty-btn" id="qty-plus">+</button>
+            </div>
+            <button class="btn-primary" id="add-to-cart-btn" style="flex:1">
+              <span class="material-symbols-outlined" style="font-size:18px;vertical-align:middle">add_shopping_cart</span>
+              Añadir al carrito
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <section style="margin-top:80px">
+        <h3 class="headline-sm" style="margin-bottom:32px">También te podría gustar</h3>
+        <div class="products-grid" id="related-products"></div>
+      </section>
+    </div>
+  </div>
+
+</main>
+
+<!-- ===== BOTTOM NAV (mobile) ===== -->
+<nav class="bottom-nav" id="bottom-nav">
+  <button class="bottom-nav__item active" data-page="inicio">
+    <span class="material-symbols-outlined">home</span>
+    <span>Inicio</span>
+  </button>
+  <button class="bottom-nav__item" data-page="menu-frios">
+    <span class="material-symbols-outlined">ac_unit</span>
+    <span>Fríos</span>
+  </button>
+  <button class="bottom-nav__item" data-page="menu-calientes">
+    <span class="material-symbols-outlined">local_fire_department</span>
+    <span>Calientes</span>
+  </button>
+  <button class="bottom-nav__item" data-page="historia">
+    <span class="material-symbols-outlined">menu_book</span>
+    <span>Historia</span>
+  </button>
+  <button class="bottom-nav__item" data-page="resenas">
+    <span class="material-symbols-outlined">star</span>
+    <span>Reseñas</span>
+  </button>
+</nav>
+
+<!-- ===== CART TOAST ===== -->
+<div class="cart-toast hidden" id="cart-toast">
+  <span class="material-symbols-outlined">check_circle</span>
+  <span id="cart-toast-msg">Añadido al carrito</span>
+</div>
+
+<script src="/app.js"></script>
+<script src="/consumo_api.js"></script>
+</body>
+</html>
